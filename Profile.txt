@@ -5,3 +5,9 @@ Gender: Female
 Age: 21
 Birthday: August 20, 2004
 Contact: 0963589257
+Birth of Place: Cabadbaran City
+Religio: Roman Catholic
+Father's Name: Socrates C. Galapate
+Occupation: Deceased
+Moher's Name: Maribeth C. Galapate
+Occupation: Fish Vendor
